@@ -9,6 +9,7 @@ resources:
   - deployment.yaml
   - service.yaml
   - hpa.yaml
+  - servicemonitor.yaml
 
 images:
   - name: ai381-lab5-api

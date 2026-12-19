@@ -3,6 +3,8 @@ kind: Service
 metadata:
   name: churn-api
   namespace: ai381-lab5
+  labels:
+    app: churn-api
 spec:
   selector:
     app: churn-api
